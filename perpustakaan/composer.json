@@ -1,0 +1,13 @@
+{
+    "name": "ramadhaniokta26/perpustakaan",
+    "description": "Proyek Perpustakaan Lab Sheet Pertemuan 7 - PBO",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    }
+}
